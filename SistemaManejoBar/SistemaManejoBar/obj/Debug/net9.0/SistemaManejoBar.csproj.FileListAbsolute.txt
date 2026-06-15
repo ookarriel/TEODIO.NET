@@ -1,0 +1,9 @@
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.csproj.AssemblyReference.cache
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.AssemblyInfoInputs.cache
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.AssemblyInfo.cs
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.csproj.CoreCompileInputs.cache
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.RazorAssemblyInfo.cache
+C:\Users\oscsa\Documents\Trabajo Programacion WEB (1)\Trabajo Programacion WEB\SistemaManejoBar\SistemaManejoBar\obj\Debug\net9.0\SistemaManejoBar.RazorAssemblyInfo.cs
